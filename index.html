@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#485f32" />
+  <title>Nguyễn Minh Thắng — CV Editor YouTube Remote</title>
+  <meta
+    name="description"
+    content="CV ứng tuyển vị trí Editor YouTube Remote của Nguyễn Minh Thắng — thành thạo Adobe Premiere Pro, Photoshop, CapCut, có kinh nghiệm dựng video dài YouTube storytelling và video ngắn TikTok."
+  />
+  <link rel="canonical" href="https://thangvn0987.github.io/editor-cv/" />
+  <meta property="og:title" content="Nguyễn Minh Thắng — CV Editor YouTube Remote" />
+  <meta
+    property="og:description"
+    content="Editor YouTube Remote · Adobe Premiere Pro, Photoshop, CapCut · YouTube Long-form Storytelling, TikTok Short-form &amp; Roblox Gaming."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://thangvn0987.github.io/editor-cv/" />
+  <meta property="og:image" content="https://thangvn0987.github.io/editor-cv/avatar.jpg" />
+  <meta name="twitter:card" content="summary" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232A3920'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23F8FAFC' font-family='system-ui,-apple-system,sans-serif' font-size='26' font-weight='700'%3ENT%3C/text%3E%3C/svg%3E"
+  />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("editor-cv-theme");
+        if (t === "dark" || t === "light") {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Floating Top Toolbar (Hidden on Print) -->
+  <header class="toolbar no-print" role="banner">
+    <div class="toolbar-inner">
+      <div class="toolbar-brand">
+        <span class="brand-mono">thangvn0987.github.io/editor-cv</span>
+      </div>
+
+      <div class="toolbar-actions">
+        <div
+          class="lang-switch"
+          role="group"
+          aria-label="Chuyển đổi ngôn ngữ"
+          data-i18n-aria-label="langSwitchAria"
+        >
+          <button
+            type="button"
+            class="lang-btn active"
+            data-lang="vi"
+            lang="vi"
+            aria-label="Tiếng Việt"
+            aria-pressed="true"
+          >
+            VI
+          </button>
+          <button
+            type="button"
+            class="lang-btn"
+            data-lang="en"
+            lang="en"
+            aria-label="English"
+            aria-pressed="false"
+          >
+            EN
+          </button>
+        </div>
+
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-btn"
+          aria-label="Chuyển sang giao diện tối"
+          aria-pressed="false"
+          title="Chuyển sang giao diện tối"
+        >
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button type="button" id="print-btn" class="primary-btn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span data-i18n="downloadPdf">Tải PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main 2-Column TopCV-Style Document Sheet -->
+  <main class="page-wrapper" id="cv-content">
+    <article class="cv-sheet">
+      <!-- LEFT SIDEBAR (~1/3) -->
+      <aside
+        class="cv-sidebar"
+        aria-label="Thông tin cá nhân và Kỹ năng dựng phim"
+        data-i18n-aria-label="sidebarAria"
+      >
+        <!-- Upper Olive Header Block -->
+        <div class="sidebar-hero">
+          <div class="avatar-ring">
+            <img
+              src="./avatar.jpg"
+              alt="Nguyễn Minh Thắng"
+              data-i18n-alt="fullName"
+              width="124"
+              height="124"
+              decoding="async"
+              class="avatar-photo"
+              id="avatar-photo"
+              onerror="this.classList.add('hidden');var f=document.getElementById('avatar-fallback');if(f)f.classList.add('visible');"
+            />
+            <div class="avatar-fallback" id="avatar-fallback" aria-hidden="true">
+              <span>NT</span>
+            </div>
+          </div>
+
+          <h1 class="full-name" data-i18n="fullName">Nguyễn Minh Thắng</h1>
+          <p class="role-title" data-i18n="roleTitle">Editor YouTube Remote</p>
+        </div>
+
+        <!-- Lower Dark Forest Sidebar Body -->
+        <div class="sidebar-body">
+          <!-- Contact Information -->
+          <section class="sidebar-section" aria-labelledby="heading-contact">
+            <h2 id="heading-contact" class="sr-only" data-i18n="contactHeading">Thông tin liên hệ</h2>
+            <ul class="contact-list">
+              <li class="contact-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <a href="tel:+84912494290" class="contact-text">0912 494 290</a>
+                <button
+                  type="button"
+                  class="copy-chip no-print"
+                  data-copy="0912494290"
+                  aria-label="Sao chép số điện thoại"
+                  data-i18n-aria-label="copyPhoneTitle"
+                  data-i18n-title="copyPhoneTitle"
+                  title="Sao chép số điện thoại"
+                >
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                  </svg>
+                </button>
+              </li>
+
+              <li class="contact-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </span>
+                <a href="mailto:nguyenminhthangvn0987@gmail.com" class="contact-text contact-email">nguyenminhthangvn0987<wbr>@gmail.com</a>
+                <button
+                  type="button"
+                  class="copy-chip no-print"
+                  data-copy="nguyenminhthangvn0987@gmail.com"
+                  aria-label="Sao chép email"
+                  data-i18n-aria-label="copyEmailTitle"
+                  data-i18n-title="copyEmailTitle"
+                  title="Sao chép email"
+                >
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                  </svg>
+                </button>
+              </li>
+
+              <li class="contact-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <span class="contact-text" data-i18n="location">TP. Hồ Chí Minh, Việt Nam</span>
+              </li>
+
+              <li class="contact-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="14" x="2" y="3" rx="2"></rect>
+                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                  </svg>
+                </span>
+                <span class="contact-text" data-i18n="workMode">Làm việc từ xa (Remote)</span>
+              </li>
+            </ul>
+          </section>
+
+          <!-- Career Objective / Summary (Pre-rendered in VI for zero-CLS & SEO) -->
+          <section class="sidebar-section" aria-labelledby="heading-objective">
+            <h2 id="heading-objective" class="sidebar-heading" data-i18n="summaryHeading">Mục tiêu nghề nghiệp</h2>
+            <p class="sidebar-summary" data-i18n="summaryBody">Video Editor năng động, đam mê game (đặc biệt là Roblox) và kể chuyện bằng hình ảnh, sử dụng thành thạo Adobe Premiere Pro, Photoshop và CapCut. Có kinh nghiệm dựng video dài YouTube theo kịch bản tiếng Anh lẫn video ngắn TikTok bắt trend; mong muốn đồng hành lâu dài cùng đội ngũ biên kịch tạo ra các video Story game Roblox chất lượng, giữ chân người xem tốt và đúng tiến độ.</p>
+          </section>
+
+          <!-- Core Skills with TopCV-style Progress Bars (Pre-rendered in VI) -->
+          <section class="sidebar-section" aria-labelledby="heading-skills">
+            <h2 id="heading-skills" class="sidebar-heading" data-i18n="skillsHeading">Kỹ năng chuyên môn</h2>
+            <div class="skill-bars" id="skill-bars-container">
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">Adobe Premiere Pro</div>
+                <div class="skill-bar-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Adobe Premiere Pro">
+                  <div class="skill-bar-fill" style="width: 85%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">Adobe Photoshop (Thumbnail &amp; Đồ họa)</div>
+                <div class="skill-bar-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Adobe Photoshop (Thumbnail &amp; Đồ họa)">
+                  <div class="skill-bar-fill" style="width: 80%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">CapCut (Short-form &amp; Hiệu ứng)</div>
+                <div class="skill-bar-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="CapCut (Short-form &amp; Hiệu ứng)">
+                  <div class="skill-bar-fill" style="width: 88%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">Storytelling &amp; Giữ nhịp dựng</div>
+                <div class="skill-bar-track" role="progressbar" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100" aria-label="Storytelling &amp; Giữ nhịp dựng">
+                  <div class="skill-bar-fill" style="width: 84%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">Âm thanh, SFX &amp; Phụ đề động</div>
+                <div class="skill-bar-track" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Âm thanh, SFX &amp; Phụ đề động">
+                  <div class="skill-bar-fill" style="width: 82%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">Đọc hiểu kịch bản Tiếng Anh &amp; Bắt trend</div>
+                <div class="skill-bar-track" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Đọc hiểu kịch bản Tiếng Anh &amp; Bắt trend">
+                  <div class="skill-bar-fill" style="width: 82%"></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Strengths & Tools Chips (Pre-rendered in VI) -->
+          <section class="sidebar-section" aria-labelledby="heading-tools">
+            <h2 id="heading-tools" class="sidebar-heading" data-i18n="toolsHeading">Thế mạnh &amp; Quy trình</h2>
+            <div class="sidebar-chips" id="sidebar-chips-container">
+              <span class="sidebar-chip">Story Game Roblox</span>
+              <span class="sidebar-chip">YouTube Long-form</span>
+              <span class="sidebar-chip">TikTok Short-form</span>
+              <span class="sidebar-chip">Thiết kế Thumbnail</span>
+              <span class="sidebar-chip">Motion Text</span>
+              <span class="sidebar-chip">Sound Design / SFX</span>
+              <span class="sidebar-chip">Nghiên cứu Trend</span>
+              <span class="sidebar-chip">Kịch bản Tiếng Anh</span>
+              <span class="sidebar-chip">Phối hợp Biên kịch</span>
+              <span class="sidebar-chip">Làm việc Remote</span>
+            </div>
+          </section>
+        </div>
+      </aside>
+
+      <!-- RIGHT MAIN COLUMN (~2/3) -->
+      <div class="cv-main">
+        <!-- Subtle pale-mint curved geometric corner accent (TopCV signature) -->
+        <div class="main-corner-accent" aria-hidden="true"></div>
+
+        <!-- Education -->
+        <section class="main-section" aria-labelledby="heading-education">
+          <div class="main-heading-row">
+            <span class="heading-badge" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </span>
+            <h2 id="heading-education" class="main-heading" data-i18n="educationHeading">Học vấn</h2>
+          </div>
+
+          <div class="edu-block">
+            <h3 class="edu-school" data-i18n="eduSchool">Trường Đại học Giao thông Vận tải TP.HCM (UTH)</h3>
+            <p class="edu-location" data-i18n="eduLocation">TP. Hồ Chí Minh, Việt Nam</p>
+          </div>
+        </section>
+
+        <!-- Experience (Pre-rendered in VI for zero-CLS & SEO) -->
+        <section class="main-section" aria-labelledby="heading-experience">
+          <div class="main-heading-row">
+            <span class="heading-badge" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </span>
+            <h2 id="heading-experience" class="main-heading" data-i18n="experienceHeading">Kinh nghiệm làm việc</h2>
+          </div>
+
+          <div class="projects-list" id="experience-container">
+            <article class="project-item">
+              <div class="project-header">
+                <div class="project-title-block">
+                  <h3 class="project-title">Freelance YouTube Video Editor — Kênh Uncharted Planet</h3>
+                  <div class="project-role-line">
+                    <span class="role-label">Video Editor (Long-form)</span>
+                    <span class="scope-label">Kênh YouTube Tiếng Anh · Freelance</span>
+                  </div>
+                </div>
+                <a class="repo-link" href="https://youtube.com/@unchartedplanettv" target="_blank" rel="noopener noreferrer" aria-label="Xem kênh YouTube: youtube.com/@unchartedplanettv">
+                  <span>youtube.com/@unchartedplanettv</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+              <p class="project-summary">Kênh YouTube thể loại tài liệu – khám phá (documentary storytelling) bằng tiếng Anh, kể những câu chuyện về các vùng đất xa xôi, địa hình khắc nghiệt, hòn đảo cô lập và những nơi khác biệt trên địa cầu.</p>
+              <ul class="project-bullets">
+                <li>Thực hiện hậu kỳ các <strong>video dài YouTube</strong> bằng <strong>Adobe Premiere Pro</strong> bám sát kịch bản tiếng Anh có sẵn, giữ nhịp kể chuyện cuốn hút và tăng tỷ lệ giữ chân người xem (retention).</li>
+                <li>Tìm kiếm, chọn lọc và đồng bộ <strong>B-roll, bản đồ/tư liệu minh họa</strong>, phối nhạc nền &amp; hiệu ứng âm thanh (SFX), chèn chữ nổi bật và cân chỉnh hình ảnh đồng bộ với phong cách kênh.</li>
+                <li>Chủ động trao đổi từ xa, tiếp thu phản hồi chỉnh sửa nhanh chóng và đảm bảo bàn giao sản phẩm hoàn thiện đúng chất lượng, đúng tiến độ.</li>
+              </ul>
+              <div class="project-stack">
+                <span class="tech-pill">Adobe Premiere Pro</span>
+                <span class="tech-pill">Adobe Photoshop</span>
+                <span class="tech-pill">YouTube Long-form</span>
+                <span class="tech-pill">Storytelling</span>
+                <span class="tech-pill">English Script</span>
+                <span class="tech-pill">Sound &amp; SFX</span>
+              </div>
+            </article>
+
+            <article class="project-item">
+              <div class="project-header">
+                <div class="project-title-block">
+                  <h3 class="project-title">Freelance Short-Form Video Editor (TikTok)</h3>
+                  <div class="project-role-line">
+                    <span class="role-label">Short-Form Editor</span>
+                    <span class="scope-label">Nội dung ngắn · Freelance</span>
+                  </div>
+                </div>
+              </div>
+              <p class="project-summary">Sản xuất hậu kỳ các video ngắn (short-form) tối ưu cho nền tảng TikTok, tập trung vào nhịp dựng gọn gàng, hiệu ứng sinh động và khả năng bắt nhịp xu hướng.</p>
+              <ul class="project-bullets">
+                <li>Dựng video ngắn bằng <strong>CapCut</strong> và <strong>Premiere Pro</strong> với mở đầu thu hút (hook 3 giây đầu), nhịp cắt linh hoạt, chuyển cảnh mượt và <strong>motion text / phụ đề động</strong> dễ đọc.</li>
+                <li>Kết hợp <strong>Adobe Photoshop</strong> cắt ghép nhân vật, thiết kế chữ tiêu đề, khung hình minh họa và ảnh bìa sắc nét giúp tăng tỷ lệ bấm xem.</li>
+                <li>Thường xuyên theo dõi, phân tích <strong>trend nội dung &amp; âm thanh thịnh hành</strong> để áp dụng sáng tạo vào từng kịch bản ngắn.</li>
+              </ul>
+              <div class="project-stack">
+                <span class="tech-pill">CapCut</span>
+                <span class="tech-pill">Adobe Premiere Pro</span>
+                <span class="tech-pill">Adobe Photoshop</span>
+                <span class="tech-pill">TikTok Short-form</span>
+                <span class="tech-pill">Motion Text</span>
+                <span class="tech-pill">Trend Research</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Role Fit / Gaming & Storytelling Highlights (Pre-rendered in VI) -->
+        <section class="main-section" aria-labelledby="heading-highlights">
+          <div class="main-heading-row">
+            <span class="heading-badge" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </span>
+            <h2 id="heading-highlights" class="main-heading" data-i18n="highlightsHeading">Điểm phù hợp &amp; Định hướng</h2>
+          </div>
+
+          <ul class="highlights-list" id="highlights-container">
+            <li><strong>Đam mê Game, đặc biệt là Roblox:</strong> Yêu thích và thường xuyên theo dõi các kênh YouTube dạng <strong>Story game Roblox</strong>, nắm rõ tâm lý người xem, tiết tấu kể chuyện kịch tính và các điểm nhấn gây tò mò/hài hước.</li>
+            <li><strong>Đọc hiểu Tiếng Anh &amp; phối hợp biên kịch tốt:</strong> Quen làm việc trực tiếp với kịch bản tiếng Anh trên kênh YouTube nước ngoài, dễ dàng chuyển hóa ý tưởng từ team biên kịch thành thước phim mạch lạc, giàu cảm xúc.</li>
+            <li><strong>Tác phong làm việc Remote kỷ luật &amp; cầu tiến:</strong> Chủ động quản lý thời gian, tinh thần trách nhiệm cao, hòa đồng, ham học hỏi và luôn săn tìm các xu hướng dựng mới để nâng chất lượng kênh.</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <!-- Subtle Screen-Only Footer (Outside <main> for valid contentinfo landmark) -->
+  <footer class="site-footer no-print">
+    <div class="site-footer-inner">
+      <span data-i18n="footerNote">Tối ưu cho nhà tuyển dụng · Hỗ trợ in PDF 2 cột chuẩn khổ A4</span>
+      <button type="button" id="share-link-btn" class="text-link-btn">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+          <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+        </svg>
+        <span data-i18n="copyCvLink">Sao chép Link CV</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast no-print" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
