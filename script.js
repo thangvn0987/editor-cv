@@ -11,6 +11,7 @@ const CV_DATA = {
     sidebarAria: "Thông tin cá nhân và Kỹ năng dựng phim",
     contactHeading: "Thông tin liên hệ",
     downloadPdf: "Tải PDF",
+    pdfFile: "Nguyen-Minh-Thang-CV-Editor-VI.pdf",
     fullName: "Nguyễn Minh Thắng",
     roleTitle: "Editor YouTube Remote",
     location: "TP. Hồ Chí Minh, Việt Nam",
@@ -100,6 +101,7 @@ const CV_DATA = {
     sidebarAria: "Profile and Video Editing Skills",
     contactHeading: "Contact Information",
     downloadPdf: "Download PDF",
+    pdfFile: "Nguyen-Minh-Thang-CV-Editor-EN.pdf",
     fullName: "Nguyen Minh Thang",
     roleTitle: "Remote YouTube Video Editor",
     location: "Ho Chi Minh City, Vietnam",
@@ -526,7 +528,17 @@ function init() {
 
   const printBtn = document.getElementById("print-btn");
   printBtn?.addEventListener("click", () => {
-    window.print();
+    const file = (CV_DATA[currentLang] || CV_DATA.vi).pdfFile;
+    if (file) {
+      const link = document.createElement("a");
+      link.href = `./${file}`;
+      link.download = file;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+    } else {
+      window.print();
+    }
   });
 
   document.querySelectorAll(".copy-chip").forEach((btn) => {
